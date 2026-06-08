@@ -1,0 +1,9 @@
+User-agent: *
+Allow: /
+
+# Authenticated areas have no useful content for crawlers.
+Disallow: /dashboard
+Disallow: /book
+Disallow: /travel-log
+
+Sitemap: https://daily-travel-booking-system.example.com/sitemap.xml

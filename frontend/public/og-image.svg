@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" role="img" aria-label="Daily Travel Booking System">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0b1120" />
+      <stop offset="100%" stop-color="#1e293b" />
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#2563eb" />
+      <stop offset="100%" stop-color="#06b6d4" />
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="630" fill="url(#bg)" />
+  <g transform="translate(96,210)">
+    <rect width="96" height="96" rx="22" fill="url(#accent)" />
+    <g fill="none" stroke="#ffffff" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" transform="translate(24,21)">
+      <rect x="0" y="0" width="48" height="42" rx="8" />
+      <line x1="0" y1="18" x2="48" y2="18" />
+      <circle cx="12" cy="52" r="5" fill="#ffffff" />
+      <circle cx="36" cy="52" r="5" fill="#ffffff" />
+    </g>
+  </g>
+  <text x="96" y="190" font-family="Inter, Segoe UI, sans-serif" font-size="34" fill="#06b6d4" font-weight="700" letter-spacing="2">DAILY TRAVEL BOOKING SYSTEM</text>
+  <text x="220" y="282" font-family="Inter, Segoe UI, sans-serif" font-size="76" fill="#ffffff" font-weight="800">Book rides in seconds</text>
+  <text x="96" y="430" font-family="Inter, Segoe UI, sans-serif" font-size="34" fill="#cbd5e1">Secure accounts · Driver preferences · Instant fare estimates</text>
+  <text x="96" y="486" font-family="Inter, Segoe UI, sans-serif" font-size="34" fill="#cbd5e1">Travel log · Dark mode · Fully responsive</text>
+  <rect x="96" y="540" width="220" height="8" rx="4" fill="url(#accent)" />
+</svg>
